@@ -34,9 +34,8 @@
 ## 📸 Screenshot
 
 <p align="center">
-  <img src="https://i.ibb.co/wrrB63yb/Screenshot-2026-06-19-010030.png" alt="Shadow Injector UI" width="700">
+  <img src="https://raw.githubusercontent.com/Shadow123123-max/ShadowInjector/main/guiscreen.png" alt="Shadow Injector UI" width="700">
 </p>
-
 ---
 
 ## 🚀 How to Use
